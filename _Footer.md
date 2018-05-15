@@ -1,0 +1,1 @@
+<p align="center"> Copyright © 2018 LogMeIn. NanorepUI SDK. All rights reserved. </p>
