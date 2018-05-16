@@ -4,36 +4,17 @@ Nanorep is an SDK that contains two main services: Search & Conversation.
 
 ## Getting Started with Nanorep SDK
 
-### SDK Traditional Installation
-
-First you have to download below frameworks: 
-1. NanorepUI
-2. NanorepEngine
-3. NRAccessibility
-
-From [here](https://dl.bintray.com/nanorep/Specs/)
-
-Choose the project and the target, in the `Embedded Binaries` click on the `+` sign 
-
-![alt text](https://cloud.githubusercontent.com/assets/2345998/20973501/72d586fe-bca1-11e6-8e79-156abcce69c0.png)
-
-Click on the `add Other..`
-
-![alt text](https://cloud.githubusercontent.com/assets/2345998/20973500/72d22284-bca1-11e6-9554-b15f90eff60b.png)
-
-Choose the `NanorepUI.framework` file and select `Copy items if needed`
-
 ### SDK CocoaPods Installation
 
 This document will explain how to intergrate Nanorep SDK into your project using CocoaPods.
-**Sample** projects can be found on [GitHub](https://github.com/nanorepsdk/NRSDK-iOS-Samples)
+**Sample** projects can be found on [GitHub](https://github.com/Bold360ai/Bold360ai-iOS-SDK-samples)
 
-### Requirements
-+ Xcode 8.3.3
+#### Requirements
++ Xcode 9 and above
 + Deployment target 9.0 or above (valid architectures - armv7, arm64)
 + [CocoaPods](https://guides.cocoapods.org/using/getting-started.html)
 
-### Setup
+#### Setup
 1. Create a file named `Podfile` in the root directory of your project (note that it does not contain an extension)
 2. Add Official CocoaPods PodSpecs repository to your Podfile:
     `source 'https://github.com/CocoaPods/Specs.git'`
@@ -53,6 +34,25 @@ pod 'NanorepUI'
 5. Using *terminal*, with your project root directory as the *working path*, run:
     `pod install`
 >This will download all the necessary files which are required to integrate the Nanorep into your project.
+
+### SDK Traditional Installation
+
+First you have to download below frameworks: 
+1. NanorepUI
+2. NanorepEngine
+3. NRAccessibility
+
+From [here](https://dl.bintray.com/nanorep/Specs/)
+
+Choose the project and the target, in the `Embedded Binaries` click on the `+` sign 
+
+![alt text](https://cloud.githubusercontent.com/assets/2345998/20973501/72d586fe-bca1-11e6-8e79-156abcce69c0.png)
+
+Click on the `add Other..`
+
+![alt text](https://cloud.githubusercontent.com/assets/2345998/20973500/72d22284-bca1-11e6-9554-b15f90eff60b.png)
+
+Choose the `NanorepUI.framework` file and select `Copy items if needed`
 
 ## How to use the SDK:
 
