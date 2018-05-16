@@ -6,7 +6,12 @@ Nanorep is an SDK that contains two main services: Search & Conversation.
 
 ### SDK Traditional Installation
 
-First you can get the framwork file from: [NanorepUI.framework](https://dl.bintray.com/nanorep/Specs/)
+First you have to download below frameworks: 
+1. NanorepUI
+2. NanorepEngine
+3. NRAccessibility
+
+From [here](https://dl.bintray.com/nanorep/Specs/)
 
 Choose the project and the target, in the `Embedded Binaries` click on the `+` sign 
 
