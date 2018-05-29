@@ -71,7 +71,21 @@ Click on the `add Other..`
 
 ![](images/SDKTraditionalInstallation/2.png)
 
-Choose the `NanorepUI.framework` file and select `Copy items if needed`
+Choose:
+
+* `NanorepUI.framework`
+* `NanorepEngine.framework`
+* `NRAccessibility.framework`
+
+![](images/SDKTraditionalInstallation/3.png)
+
+Select `Copy items if needed`
+
+![](images/SDKTraditionalInstallation/4.png)
+
+Final result should be:
+
+![](images/SDKTraditionalInstallation/5.png)
 
 ## How to use the SDK:
 
