@@ -32,3 +32,7 @@ pod install
 ```
 
 >This will download all the necessary files which are required to integrate the Nanorep into your project.
+
+#### Sample
+
+All our samples are cocoapods oriented, for samples [click here](https://github.com/Bold360ai/Bold360ai-iOS-SDK-samples)
