@@ -2,7 +2,7 @@
 
 [Requirements](InstallationRequirements)
 
-[Cocoapods Installation](CocoapodsInstallation)
+[Cocoapods Installation (**Recommended**)](CocoapodsInstallation)
 
 [Traditional Installation](TraditionalInstallation)
 
