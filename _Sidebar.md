@@ -12,7 +12,8 @@
 
 ### Release Notes
 
-[Versions & Release Notes](https://github.com/bold360ai/bold360ai_ios_sdk/releases)
+[Release Notes](https://github.com/bold360ai/bold360ai_ios_sdk/releases)
+[Versions List](https://github.com/bold360ai/bold360ai_ios_sdk/tags)
 
 ---
 
