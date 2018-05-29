@@ -10,7 +10,7 @@
 
 <details><summary>Steps to download</summary><p>
 
-> 1. Go to (Releases)[https://github.com/bold360ai/bold360ai_ios_sdk/releases] 
+> 1. Go to [Releases](https://github.com/bold360ai/bold360ai_ios_sdk/releases)
 > 2. Choose latest/ relevant version
 > 3. Under "Don't Use Cocoapods?" Download all the above frameworks
 
