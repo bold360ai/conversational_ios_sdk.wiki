@@ -1,4 +1,4 @@
-# bold360ai_ios_sdk
+# bold360ai iOS SDK
 
 ### Demo: [Demo repo](https://github.com/Bold360ai/Bold360ai-iOS-SDK-samples).
 
