@@ -6,6 +6,8 @@
 
 [Traditional Installation](TraditionalInstallation)
 
+[How to use the SDK](HowToUseSDK)
+
 ---
 
 ### NanorepEngine
