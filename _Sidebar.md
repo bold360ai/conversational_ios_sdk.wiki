@@ -1,5 +1,6 @@
 ### Getting Started
 
+[Requirements](InstallationRequirements)
 [Cocoapods Installation](CocoapodsInstallation)
 
 [Traditional Installation](TraditionalInstallation)
