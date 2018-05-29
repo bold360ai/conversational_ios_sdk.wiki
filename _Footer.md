@@ -1,1 +1,1 @@
-<p align="center"> Copyright © 2018 LogMeIn. NanorepUI SDK. All rights reserved. </p>
+<p align="center"> Copyright © 2018 LogMeIn. bold360ai iOS SDK. All rights reserved. </p>
