@@ -41,3 +41,7 @@ Select `Copy items if needed`
 Final result should be:
 
 ![](images/SDKTraditionalInstallation/5.png)
+
+#### Sample
+
+For SDK Traditional Installation Sample [click here](https://github.com/bold360ai/Bold360ai-iOS-SDK-Samples/tree/master/TraditionalInstallationSample)
