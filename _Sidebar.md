@@ -8,6 +8,8 @@
 
 [How to use the SDK](HowToUseSDK)
 
+[Basic Samples](https://github.com/Bold360ai/Bold360ai-iOS-SDK-samples)
+
 ---
 
 ### Release Notes
