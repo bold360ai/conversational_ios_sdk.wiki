@@ -65,13 +65,11 @@ pod install
 
 Choose the project and the target, in the `Embedded Binaries` click on the `+` sign 
 
-
-
-![alt text](https://cloud.githubusercontent.com/assets/2345998/20973501/72d586fe-bca1-11e6-8e79-156abcce69c0.png)
+![](images/SDKTraditionalInstallation/1.png)
 
 Click on the `add Other..`
 
-![alt text](https://cloud.githubusercontent.com/assets/2345998/20973500/72d22284-bca1-11e6-9554-b15f90eff60b.png)
+![](images/SDKTraditionalInstallation/2.png)
 
 Choose the `NanorepUI.framework` file and select `Copy items if needed`
 
