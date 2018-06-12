@@ -21,6 +21,9 @@
 // On failure
 - (void)didFailSubmitFormWithError:(NSError *)error;
 
+ // (optional) Enable / Disable Popup confirmation (default is true)
+- (BOOL)shouldPresentConfirmationPopupForChannel:(NRChanneling *)channel;
+
 @end
 ```
 
