@@ -1,6 +1,6 @@
 ## Extra Data
 
-![](https://raw.githubusercontent.com/wiki/nanorepsdk/NanorepUI/Extra%20Data.png)
+![](https://raw.githubusercontent.com/wiki/bold360ai/bold360ai_ios_sdk/Extra%20Data.png)
 
 
 ```ObjectiveC
