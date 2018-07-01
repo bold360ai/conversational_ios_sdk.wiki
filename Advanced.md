@@ -122,6 +122,14 @@ switch (channel.type) {
 }
 ```
 
+## Report Channel
+
+Must be called on escalation click, this call will update the Nanorep's server with the right channel selection, for analytics
+
+```objective c
+- (void)reportChanneling:(NRChanneling *)channel article:(NRQueryResult *)result;
+```
+
 ## Linked Articles
 ---
 
