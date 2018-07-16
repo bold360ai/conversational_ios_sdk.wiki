@@ -52,6 +52,8 @@
 
 [Conversation](Conversation)
 
+[Bot Configuration](Bot-Configuration)
+
 [History Service](Conversation-History-Service)
 
 ---
