@@ -6,6 +6,7 @@ You can add custom styling to your `Conversation` by pointing to customized HTML
 ## 1. Customize HTML
 
 Please download default chat view html,
+
 https://cdn-customers.nanorep.com/v3/view-default.html
 
 Customize the html by some editor and save on a public remote server.
@@ -17,6 +18,7 @@ Customize the html by some editor and save on a public remote server.
 ## 2. Customize CSS
 
 Please download default chat view html,
+
 https://cdn-customers.nanorep.com/v3/skin-default.css
 
 Customize the css by some editor and save on a public remote server.
