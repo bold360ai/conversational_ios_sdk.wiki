@@ -31,7 +31,15 @@ Customize the css by some editor and save on a public remote server.
 
 # Sample
 
+This sample will change conversation background.
+Below my custom HTML & CSS
 
+* [Custom HTML](recources/CustomUISample/view-default.html)
 
+* [Custom CSS](recources/CustomUISample/skin-default.css)
+
+Then point above custom html under [ConversationDemo](https://github.com/bold360ai/Bold360ai-iOS-SDK-Samples/tree/master/Conversation-Samples/ConversationDemo) 
+
+> Result: your customized html will be loaded.
 
 
