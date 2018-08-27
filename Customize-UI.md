@@ -32,7 +32,7 @@ Customize the css by some editor and save on a public remote server.
 # Sample
 
 This sample will change conversation background.
-Below my custom HTML & CSS
+Below you can see custom HTML & CSS
 
 * [Custom HTML](recources/CustomUISample/view-default.html)
 
