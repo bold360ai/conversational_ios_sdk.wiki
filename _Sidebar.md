@@ -56,7 +56,7 @@
 
 [History Service](Conversation-History-Service)
 
-[Change UI (HTML, CSS)](Change-UI)
+[Customize UI (HTML, CSS)](Customize-UI)
 
 ---
 
