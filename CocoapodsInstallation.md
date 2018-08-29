@@ -6,6 +6,7 @@
 + [Install CocoaPods](https://guides.cocoapods.org/using/getting-started.html)
 
 #### Setup
+>Note: Using CocoaPods on an existing Xcode project will modify the project file, so you may want to make a backup before doing this.
 1. Create a file named `Podfile` in the root directory of your project
 2. Add Official CocoaPods PodSpecs repository to your Podfile:
 
