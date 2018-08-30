@@ -68,6 +68,7 @@ var accountParams: AccountParams?
 
 ```objc
 TBD
+```
 
 #### Setup Bot Configuration
 
