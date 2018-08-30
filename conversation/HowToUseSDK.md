@@ -1,7 +1,5 @@
 ## How to use the SDK:
 
->// Objective C
-
 # Quick Start
 
 In this section, you'll learn how to build a basic conversation application using the bold360ai SDK for iOS.
