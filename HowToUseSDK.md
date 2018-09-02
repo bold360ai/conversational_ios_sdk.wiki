@@ -93,12 +93,11 @@ TBD
 ```swift
 func setupAccountParams() -> AccountParams {
     let params = AccountParams()
-    let localAccountParams = AccountParamsHelper.getLocalParams()
-    params.account = localAccountParams[AccountParamsHelper.accountParamsKeys.Account]
-    params.knowledgeBase = localAccountParams[AccountParamsHelper.accountParamsKeys.KnowledgeBase]
-    params.apiKey = localAccountParams[AccountParamsHelper.accountParamsKeys.ApiKey]
-    params.nanorepContext = ["UserRole": AccountParamsHelper.accountParamsKeys.NanorepContext]
-    params.perform(Selector.init(("setServer:")), with: localAccountParams[AccountParamsHelper.accountParamsKeys.Server])
+    params.account = _account_
+    params.knowledgeBase = _knowledge_base_
+    params.apiKey = _api_key_
+    params.nanorepContext = _context_
+    params.perform(Selector.init(("setServer:")), with: _server_])
         
     return params
 }
