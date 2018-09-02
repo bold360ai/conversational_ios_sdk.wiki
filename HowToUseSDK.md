@@ -70,6 +70,8 @@ var accountParams: AccountParams?
 TBD
 ```
 
+`AccountParams` exposes many properties, for more info click [here](https://github.com/bold360ai/bold360ai_ios_sdk/wiki/Account-Params)
+
 #### Setup Bot Configuration
 
 >swift
