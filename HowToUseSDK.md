@@ -128,7 +128,7 @@ TBD
 >swift
 
 ```swift
-self.chatController.uiConfiguration
+self.chatController.uiConfiguration = self.config
 ```
 
 >objc
@@ -143,8 +143,8 @@ TBD
 
 ```swift
 self.chatController.delegate = self
-<!-- self.chatController.handOver = self -->
-<!-- self.chatController.speechReconitionDelegate = self -->
+// self.chatController.handOver = self
+// self.chatController.speechReconitionDelegate = self
 ```
 
 >objc
