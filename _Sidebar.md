@@ -60,6 +60,8 @@
 
 [Customize UI (HTML, CSS)](Customize-UI)
 
+[Control Welcome Message Presentation](Control-Welcome-Message-Presentation)
+
 ---
 
 ### Nanorep Search
