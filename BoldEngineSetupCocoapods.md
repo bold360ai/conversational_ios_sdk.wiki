@@ -40,7 +40,7 @@ Make sure after running pod update terminal shows that **the version was install
 
 #### Sample
 
-[Click Here for Basic Sample]()
+[Click Here for Basic Sample](https://github.com/bold360ai/Bold360ai-iOS-SDK-Samples/tree/boldEngineSample)
 
 After you download the sample please look on
 
