@@ -41,3 +41,14 @@ Make sure after running pod update terminal shows that **the version was install
 #### Sample
 
 [Click Here for Basic Sample]()
+
+After you download the sample please look on
+
+1. `Podfile` - To see how to get `BoldEngine`
+2. `ViewController.swift`
+
+>To see import:
+>`import BoldEngine`
+
+>To see usage:
+>`var account: BCAccount? = nil`
