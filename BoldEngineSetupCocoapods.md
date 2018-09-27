@@ -42,6 +42,8 @@ Make sure after running pod update terminal shows that **the version was install
 
 [Click Here for Basic Sample](https://github.com/bold360ai/Bold360ai-iOS-SDK-Samples/tree/boldEngineSample)
 
+Please **Download BoldEngineBasicSample**
+
 After you download the sample please look on
 
 1. `Podfile` - To see how to get `BoldEngine`
