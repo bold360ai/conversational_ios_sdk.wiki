@@ -36,7 +36,7 @@ pod update
 >**Important:**
 Make sure after running pod update terminal shows that **the version was installed is 1.0.1**
 
-`Installing BoldEngine (1.0.1)`
+> `Installing BoldEngine (1.0.1)`
 
 #### Sample
 
