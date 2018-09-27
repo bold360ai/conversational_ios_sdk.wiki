@@ -33,6 +33,11 @@ pod update
 
 >This will download all the necessary files which are required to integrate the 'BoldEngine' into your project.
 
+>Important:
+**Make sure after running pod update terminal shows that the version was installed is 1.0.1:**
+
+`Installing BoldEngine (1.0.1)`
+
 #### Sample
 
 [Click Here for Basic Sample]()
